@@ -26,11 +26,11 @@
 @media(max-width:800px){.consult-layout{grid-template-columns:1fr;gap:45px}.consult-side{position:static}.admin-toolbar,.admin-actions{align-items:stretch;flex-direction:column}.admin-actions select{max-width:none}}
 
 /* ---------- 표·보조 요소 (자동 수정으로 들어온 요소를 사이트 톤에 맞춤) ---------- */
-.info-table,.product-compare-table,.method-table,.guide-table{width:100%;border-collapse:collapse;margin:28px 0 40px;border-top:1px solid var(--ink);font-size:15px;line-height:1.65}
-.info-table caption,.product-compare-table caption,.method-table caption,.guide-table caption{caption-side:bottom;text-align:left;padding-top:14px;font-size:12px;color:var(--muted)}
+.info-table,.product-compare-table,.method-table,.guide-table{width:100%;border-collapse:collapse;margin:28px 0 40px;border-top:1px solid var(--ink);font-size:17px;line-height:1.65}
+.info-table caption,.product-compare-table caption,.method-table caption,.guide-table caption{caption-side:bottom;text-align:left;padding-top:14px;font-size:13px;color:var(--muted)}
 .info-table th,.info-table td,.product-compare-table th,.product-compare-table td,.method-table th,.method-table td,.guide-table th,.guide-table td{padding:20px 24px 20px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 .info-table thead th,.product-compare-table thead th,.method-table thead th,.guide-table thead th{padding-top:16px;padding-bottom:16px;font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--coral-dark)}
-.info-table tbody th,.product-compare-table tbody th,.method-table tbody th,.guide-table tbody th{width:24%;font-size:16px;font-weight:750;color:var(--ink)}
+.info-table tbody th,.product-compare-table tbody th,.method-table tbody th,.guide-table tbody th{width:24%;font-size:17px;font-weight:750;color:var(--ink)}
 .info-table td,.product-compare-table td,.method-table td,.guide-table td{color:#53605b}
 .section-re2o-guide h3{font-size:25px;letter-spacing:-.04em;margin:64px 0 12px}
 .section-re2o-guide .container>p{max-width:760px;color:#53605b;font-size:17px}
@@ -50,8 +50,10 @@
 .guide-links .media-card{min-height:250px}
 .guide-links .media-card h2{margin-top:38px}
 .section-tight{padding-top:0}
+.guide-more{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:20px;padding:0 25px}
+.guide-more .geo-auto-link{margin:0}
 @media (max-width:800px){
-  .info-table,.product-compare-table,.method-table,.guide-table{font-size:14px}
+  .info-table,.product-compare-table,.method-table,.guide-table{font-size:16px}
   .info-table thead,.product-compare-table thead,.method-table thead,.guide-table thead{display:none}
   .info-table tr,.product-compare-table tr,.method-table tr,.guide-table tr{display:block;padding:18px 0;border-bottom:1px solid var(--line)}
   .info-table th,.info-table td,.product-compare-table th,.product-compare-table td,.method-table th,.method-table td,.guide-table th,.guide-table td{display:block;width:auto;padding:0 0 6px;border:0}
